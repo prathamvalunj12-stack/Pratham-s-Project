@@ -1,0 +1,6 @@
+{
+  "name": "AniDEX",
+  "description": "AI-powered real-world Pokédex for children to explore biodiversity through gamification, live wildlife identification, and real-world tree planting conservation.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
