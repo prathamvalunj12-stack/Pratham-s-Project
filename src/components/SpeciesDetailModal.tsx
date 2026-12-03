@@ -1,14 +1,11 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { SpeciesInfo } from '../types/anidex';
 import { useAniDex } from '../context/AniDexContext';
 import { soundEffects } from '../utils/soundEffects';
-import { getCategoryFallbackImage, getVerifiedSpeciesImage } from '../utils/imageUtils';
-import { X, Volume2, ShieldAlert, Sparkles, MapPin, Utensils, HeartHandshake, CheckCircle2, AlertTriangle, Radio, Play, Pause, Music, Activity } from 'lucide-react';
+import { X, Volume2, ShieldAlert, Sparkles, MapPin, Utensils, HeartHandshake, CheckCircle2, AlertTriangle } from 'lucide-react';
 
 export const SpeciesDetailModal: React.FC = () => {
   const { selectedSpecies, setSelectedSpecies } = useAniDex();
-  const [isPlaying, setIsPlaying] = useState<boolean>(false);
-  const [activeVariant, setActiveVariant] = useState<'call' | 'song' | 'echolocation'>('call');
 
   if (!selectedSpecies) return null;
 
@@ -41,17 +38,8 @@ export const SpeciesDetailModal: React.FC = () => {
 
   const iucnInfo = getIucnBadge(selectedSpecies.iucnStatus);
 
-  const handlePlaySound = (variant: 'call' | 'song' | 'echolocation' = 'call') => {
-    setActiveVariant(variant);
-    setIsPlaying(true);
-    const duration = soundEffects.playAnimalSound(
-      selectedSpecies.soundType || selectedSpecies.category.toLowerCase(),
-      selectedSpecies.commonName,
-      variant
-    );
-    setTimeout(() => {
-      setIsPlaying(false);
-    }, (duration || 1.5) * 1000);
+  const handlePlaySound = () => {
+    soundEffects.playAnimalSound(selectedSpecies.soundType || 'general');
   };
 
   return (
@@ -79,12 +67,11 @@ export const SpeciesDetailModal: React.FC = () => {
               {/* Image Frame */}
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-4 border-white/20 shadow-inner bg-black/40 flex-shrink-0 group">
                 <img
-                  src={getVerifiedSpeciesImage(selectedSpecies)}
+                  src={selectedSpecies.defaultImageUrl}
                   alt={selectedSpecies.commonName}
-                  referrerPolicy="no-referrer"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   onError={(e) => {
-                    (e.target as HTMLImageElement).src = getCategoryFallbackImage(selectedSpecies.category);
+                    (e.target as HTMLImageElement).src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/US_199_Redwood_Highway.jpg/330px-US_199_Redwood_Highway.jpg';
                   }}
                 />
                 <div className="absolute top-2 left-2 bg-black/70 backdrop-blur-md px-2.5 py-1 rounded-full text-[11px] font-bold text-white border border-white/20 uppercase tracking-widest">
@@ -135,81 +122,6 @@ export const SpeciesDetailModal: React.FC = () => {
                     <span className="truncate max-w-[180px]">Diet: {selectedSpecies.diet}</span>
                   </div>
                 </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Bio-Acoustic Sound Library & Vocalization Player */}
-          <div className="bg-gradient-to-r from-slate-900 via-emerald-950/90 to-teal-950 p-4 sm:p-5 rounded-2xl border border-emerald-500/50 shadow-lg space-y-4">
-            <div className="flex items-center justify-between flex-wrap gap-2">
-              <div className="flex items-center gap-2.5">
-                <div className="p-2 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
-                  <Radio className="w-5 h-5 animate-pulse" />
-                </div>
-                <div>
-                  <h3 className="text-xs sm:text-sm font-extrabold text-emerald-300 uppercase tracking-wider flex items-center gap-2">
-                    <span>Bio-Acoustic Sound Library</span>
-                    <span className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-[10px] text-emerald-300 border border-emerald-500/40">
-                      SPECIES AUDIO
-                    </span>
-                  </h3>
-                  <p className="text-xs text-slate-300 font-medium">
-                    Listen to the natural vocalization & acoustic call of {selectedSpecies.commonName}
-                  </p>
-                </div>
-              </div>
-
-              {/* Live Equalizer Animation */}
-              <div className="flex items-center gap-2 bg-black/40 px-3 py-1.5 rounded-xl border border-white/10">
-                <Activity className={`w-4 h-4 ${isPlaying ? 'text-emerald-400 animate-spin' : 'text-slate-500'}`} />
-                <div className="flex items-end gap-1 h-5 px-1">
-                  <span className={`w-1 rounded-full bg-emerald-400 transition-all ${isPlaying ? 'h-4 animate-bounce' : 'h-1.5'}`}></span>
-                  <span className={`w-1 rounded-full bg-teal-400 transition-all ${isPlaying ? 'h-5 animate-bounce [animation-delay:0.15s]' : 'h-2'}`}></span>
-                  <span className={`w-1 rounded-full bg-emerald-300 transition-all ${isPlaying ? 'h-3 animate-bounce [animation-delay:0.3s]' : 'h-1'}`}></span>
-                  <span className={`w-1 rounded-full bg-amber-400 transition-all ${isPlaying ? 'h-4.5 animate-bounce [animation-delay:0.2s]' : 'h-2.5'}`}></span>
-                </div>
-              </div>
-            </div>
-
-            {/* Main Audio Control Bar */}
-            <div className="flex flex-col sm:flex-row items-center gap-3 bg-black/50 p-3 rounded-xl border border-white/10">
-              <button
-                onClick={() => handlePlaySound('call')}
-                className={`w-full sm:w-auto px-5 py-2.5 rounded-xl font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-md active:scale-95 border ${
-                  isPlaying 
-                    ? 'bg-amber-500 text-slate-950 border-amber-300 shadow-amber-500/20' 
-                    : 'bg-emerald-500 hover:bg-emerald-400 text-slate-950 border-emerald-300 shadow-emerald-500/20'
-                }`}
-              >
-                {isPlaying ? <Pause className="w-4 h-4 fill-current" /> : <Play className="w-4 h-4 fill-current" />}
-                <span>{isPlaying ? 'Playing Vocalization...' : 'Play Primary Species Call'}</span>
-              </button>
-
-              {/* Call Variants */}
-              <div className="flex items-center gap-2 w-full sm:w-auto overflow-x-auto pb-1 sm:pb-0">
-                <button
-                  onClick={() => handlePlaySound('call')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all border flex items-center gap-1.5 whitespace-nowrap ${
-                    activeVariant === 'call' 
-                      ? 'bg-emerald-600/80 text-white border-emerald-400' 
-                      : 'bg-slate-800/80 hover:bg-slate-700 text-slate-300 border-slate-700'
-                  }`}
-                >
-                  <Volume2 className="w-3.5 h-3.5" />
-                  <span>Primary Call</span>
-                </button>
-
-                <button
-                  onClick={() => handlePlaySound('song')}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all border flex items-center gap-1.5 whitespace-nowrap ${
-                    activeVariant === 'song' 
-                      ? 'bg-teal-600/80 text-white border-teal-400' 
-                      : 'bg-slate-800/80 hover:bg-slate-700 text-slate-300 border-slate-700'
-                  }`}
-                >
-                  <Music className="w-3.5 h-3.5" />
-                  <span>Territorial Song</span>
-                </button>
               </div>
             </div>
           </div>

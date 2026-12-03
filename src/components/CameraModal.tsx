@@ -1,7 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useAniDex } from '../context/AniDexContext';
 import { apiClient } from '../services/apiClient';
-import { getCategoryFallbackImage, getVerifiedSpeciesImage } from '../utils/imageUtils';
 import { TEST_LAB_SAMPLES, TestLabSample } from '../data/mockData';
 import { HabitatType, SpeciesCategory } from '../types/anidex';
 import { soundEffects } from '../utils/soundEffects';
@@ -449,13 +448,9 @@ export const CameraModal: React.FC = () => {
                     <div className="bg-gradient-to-br from-emerald-950 via-slate-900 to-teal-950 p-6 rounded-3xl border-2 border-emerald-500/50 shadow-2xl space-y-4">
                       <div className="flex flex-col sm:flex-row items-center gap-5">
                         <img 
-                          src={mode === 'test_lab' ? getVerifiedSpeciesImage(analysisResult.species) : (capturedImage || getVerifiedSpeciesImage(analysisResult.species))} 
+                          src={mode === 'test_lab' ? selectedTestSample.imageUrl : capturedImage || ''} 
                           alt={analysisResult.species.commonName} 
-                          referrerPolicy="no-referrer"
                           className="w-32 h-32 rounded-2xl object-cover border-2 border-white/20 shadow-md" 
-                          onError={(e) => {
-                            (e.target as HTMLImageElement).src = getCategoryFallbackImage(analysisResult.species.category);
-                          }}
                         />
                         <div className="flex-1 text-center sm:text-left space-y-2">
                           <div className="flex items-center justify-center sm:justify-start gap-2 flex-wrap">

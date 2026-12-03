@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useAniDex } from '../context/AniDexContext';
 import { apiClient } from '../services/apiClient';
-import { getCategoryFallbackImage, getVerifiedSpeciesImage } from '../utils/imageUtils';
 import { HotspotLocation, HabitatType } from '../types/anidex';
 import { 
   Compass, 
@@ -220,15 +219,7 @@ export const ExploreMapView: React.FC = () => {
                 className="bg-slate-800/60 rounded-xl p-4 border border-slate-700/70 hover:border-emerald-500/60 transition-all flex flex-col justify-between shadow-sm"
               >
                 <div className="flex items-start gap-3 mb-3">
-                  <img 
-                    src={getVerifiedSpeciesImage(obs)} 
-                    alt={obs.commonName} 
-                    referrerPolicy="no-referrer"
-                    className="w-14 h-14 rounded-lg object-cover border border-slate-700 flex-shrink-0"
-                    onError={(e) => {
-                      (e.target as HTMLImageElement).src = getCategoryFallbackImage(obs.category);
-                    }}
-                  />
+                  <img src={obs.imageUrl} alt={obs.commonName} className="w-14 h-14 rounded-lg object-cover border border-slate-700 flex-shrink-0" />
                   <div className="flex-1 min-w-0 space-y-1">
                     <div className="flex items-center gap-1.5 flex-wrap">
                       <span className="text-[10px] font-semibold px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800">

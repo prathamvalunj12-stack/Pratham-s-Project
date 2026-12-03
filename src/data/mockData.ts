@@ -17,7 +17,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'They use the sun and a magnetic compass in their antennae to navigate thousands of miles.'
     ],
     conservationTip: 'Plant native milkweed species and nectar-rich wildflowers in your garden or schoolyard to create vital resting waystations!',
-    defaultImageUrl: 'https://share.google/jWBrDEwtDB0oPbowr',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/330px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg',
     soundType: 'insect',
     ecoPointsReward: 80
   },
@@ -37,7 +37,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'A fox\'s hearing is so sharp they can hear a watch ticking 40 yards away!'
     ],
     conservationTip: 'Never feed wild foxes or leave food garbage uncovered. Keep natural woodland corridors intact!',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg/330px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg',
     soundType: 'mammal',
     ecoPointsReward: 50
   },
@@ -57,7 +57,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'The blue feather color isn\'t from pigment; it\'s caused by light scattering through microscopic pockets in the feathers!'
     ],
     conservationTip: 'Keep domestic cats indoors and install window collision warnings to protect backyard songbirds.',
-    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Blue_jay_in_PP_%28cropped%29.jpg/800px-Blue_jay_in_PP_%28cropped%29.jpg',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_jay_in_PP_%2830960%29.jpg/330px-Blue_jay_in_PP_%2830960%29.jpg',
     soundType: 'bird',
     ecoPointsReward: 30
   },
@@ -77,7 +77,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Their loud honking call can alert surrounding jungle wildlife to the presence of lurking leopards or tigers!'
     ],
     conservationTip: 'Protect native scrubland and avoid using chemical rodenticides near rural farm borders.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1536514072410-5019a3c69182?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Pavo_cristatus_dhanmondi.jpg/330px-Pavo_cristatus_dhanmondi.jpg',
     soundType: 'bird',
     ecoPointsReward: 35
   },
@@ -97,7 +97,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Sparrows prefer nesting in small nooks in eaves, birdhouses, and dense climbing ivy.'
     ],
     conservationTip: 'Hang small wooden birdhouses and shallow water bowls on balconies to support urban sparrow populations.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1555169062-013468b47731?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Passer_domesticus_male_15.jpg/330px-Passer_domesticus_male_15.jpg',
     soundType: 'bird',
     ecoPointsReward: 25
   },
@@ -117,7 +117,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'A single bee will produce only about 1/12th of a teaspoon of honey during its entire lifespan.'
     ],
     conservationTip: 'Avoid chemical pesticides in your garden and leave dandelion and clover blooms for early spring bee foraging.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1568526381923-caf3fd520382?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Apis_mellifera_Western_honey_bee.jpg/330px-Apis_mellifera_Western_honey_bee.jpg',
     soundType: 'insect',
     ecoPointsReward: 30
   },
@@ -137,7 +137,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Their bright red color is a warning signal in nature called aposematism, advertising that they taste bad.'
     ],
     conservationTip: 'Encourage natural garden predators instead of spraying chemical insecticides in vegetable patches.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1533450718592-29d45635f0a9?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Coccinella_septempunctata.jpg/330px-Coccinella_septempunctata.jpg',
     soundType: 'insect',
     ecoPointsReward: 30
   },
@@ -157,7 +157,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Male Chital grow impressive lyre-shaped antlers that shed and regrow each year.'
     ],
     conservationTip: 'Support tiger reserves and natural woodland sanctuaries that maintain balanced herbivore populations.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1484406566174-9da000fda645?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Axis_axis_Kanha.jpg/330px-Axis_axis_Kanha.jpg',
     soundType: 'mammal',
     ecoPointsReward: 55
   },
@@ -177,7 +177,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'In some healthy forests, the total weight of salamanders exceeds the weight of all birds and mammals combined!'
     ],
     conservationTip: 'Leave fallen logs, rotting leaf litter, and rocks undisturbed in damp woodlands where amphibians nest.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Adult_Female_Plethodon_cinereus.jpg/330px-Adult_Female_Plethodon_cinereus.jpg',
     soundType: 'amphibian',
     ecoPointsReward: 60
   },
@@ -197,7 +197,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'During daytime heat, they fan themselves with their wide leathery wings to stay cool.'
     ],
     conservationTip: 'Protect roosting fruit trees and dispel myths about fruit bats to preserve forest seed multipliers.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1540573133985-778988177a31?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Pteropus_giganteus_at_perch.jpg/330px-Pteropus_giganteus_at_perch.jpg',
     soundType: 'mammal',
     ecoPointsReward: 65
   },
@@ -217,7 +217,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Despite looking like a fairy-tale house, this mushroom is poisonous to humans!'
     ],
     conservationTip: 'Never kick or destroy wild mushrooms; they are vital soil recyclers and nourishment hubs for ancient trees.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Amanita_muscaria_3_vliegenzwammen_op_rij.jpg/330px-Amanita_muscaria_3_vliegenzwammen_op_rij.jpg',
     soundType: 'general',
     ecoPointsReward: 90
   },
@@ -237,7 +237,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'A single venomous strike from a King Cobra contains enough neurotoxin to fell an adult Asian Elephant!'
     ],
     conservationTip: 'Support snake conservation call centers that safely relocate wild cobras away from human villages.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1531386151447-fd76ad50012f?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/King_Cobra_Ophiophagus_hannah.jpg/330px-King_Cobra_Ophiophagus_hannah.jpg',
     soundType: 'general',
     ecoPointsReward: 100
   },
@@ -257,7 +257,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Their powerful shoulder muscles allow them to drag prey weighing over 100 kg up vertical tree trunks.'
     ],
     conservationTip: 'Support anti-poaching forest patrols and community livestock compensation funds in big cat corridors.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Indian_leopard_2.jpg/330px-Indian_leopard_2.jpg',
     soundType: 'mammal',
     ecoPointsReward: 110
   },
@@ -277,7 +277,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'The yellow coloration on their casque is caused by natural preen oils spread during grooming!'
     ],
     conservationTip: 'Preserve old-growth forest canopy trees containing large hollow cavities needed for hornbill nesting.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1606567595334-d39972c85dbe?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Buceros_bicornis_-Nagarhole_National_Park%2C_Karnataka%2C_India-8.jpg/330px-Buceros_bicornis_-Nagarhole_National_Park%2C_Karnataka%2C_India-8.jpg',
     soundType: 'bird',
     ecoPointsReward: 105
   },
@@ -297,7 +297,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Their roots only grow 6 to 12 feet deep but intertwine with neighboring trees like underground hands for stability!'
     ],
     conservationTip: 'Support old-growth forest protection and participate in local native tree sapling planting drives!',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/US_199_Redwood_Highway.jpg/330px-US_199_Redwood_Highway.jpg',
     soundType: 'general',
     ecoPointsReward: 120
   },
@@ -317,7 +317,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'They spend up to 16 hours a day consuming over 150 kg of plant vegetation!'
     ],
     conservationTip: 'Protect migratory elephant corridors connecting national parks and prevent habitat fragmentation.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Elephas_maximus_%28Bandipur%29.jpg/330px-Elephas_maximus_%28Bandipur%29.jpg',
     soundType: 'mammal',
     ecoPointsReward: 135
   },
@@ -337,7 +337,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'A tiger\'s roar can be heard up to 2 miles (3 km) away through dense jungle foliage.'
     ],
     conservationTip: 'Support Project Tiger reserves, habitat corridors, and eco-tourism initiatives that empower indigenous forest communities.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tiger_in_Ranthambhore.jpg/330px-Tiger_in_Ranthambhore.jpg',
     soundType: 'mammal',
     ecoPointsReward: 200
   },
@@ -357,7 +357,7 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Unlike other big cats, snow leopards cannot roar—they purr, meow, and make a friendly puffing sound called a "chuff".'
     ],
     conservationTip: 'Support Himalayan community wildlife guards and predator-proof livestock pens for high-altitude herders.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Uncia_uncia.jpg/330px-Uncia_uncia.jpg',
     soundType: 'mammal',
     ecoPointsReward: 220
   },
@@ -377,28 +377,8 @@ export const STARTER_SPECIES: SpeciesInfo[] = [
       'Female sea turtles return to the exact same sandy beach where they hatched decades ago to lay their own eggs!'
     ],
     conservationTip: 'Reduce single-use plastic waste and participate in coastal beach cleanups to keep oceans safe.',
-    defaultImageUrl: 'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80',
+    defaultImageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/330px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg',
     soundType: 'marine',
-    ecoPointsReward: 180
-  },
-  {
-    id: 'sp-20',
-    commonName: 'Western Lowland Gorilla',
-    scientificName: 'Gorilla gorilla gorilla',
-    category: 'Mammal',
-    rarity: 'Legendary',
-    iucnStatus: 'Critically Endangered',
-    habitat: 'Forest',
-    diet: 'Roots, shoots, fruit, wild celery, and bark',
-    description: 'A gentle giant of the Congo Basin rainforests. Silverbacks lead family troops with remarkable intelligence, vocalizations, and emotional depth.',
-    funFacts: [
-      'Gorillas share over 98% of their DNA sequence with humans, making them one of our closest living relatives in nature!',
-      'Each individual gorilla has a unique nose print, just like human fingerprints, which scientists use for identification.',
-      'They build fresh woven leaf nests every single night on the forest floor or in sturdy tree branches to sleep.'
-    ],
-    conservationTip: 'Recycle old electronics and phones to reduce demand for coltan mining in gorilla rainforest habitats.',
-    defaultImageUrl: '/src/assets/images/gorilla_register_1785993768782.jpg',
-    soundType: 'mammal',
     ecoPointsReward: 180
   }
 ];
@@ -614,21 +594,12 @@ export interface TestLabSample {
 
 export const TEST_LAB_SAMPLES: TestLabSample[] = [
   {
-    id: 'test-gorilla',
-    name: 'Western Lowland Gorilla',
-    categoryLabel: '🦍 Live Species Capture (Primate)',
-    expectedResult: 'live_wildlife',
-    description: 'A wild silverback Western Lowland Gorilla captured in dense rainforest canopy. AI verifies species, awards 180 EcoPoints and Legendary Pokédex card!',
-    imageUrl: '/src/assets/images/gorilla_register_1785993768782.jpg',
-    simulatedHabitat: 'Forest'
-  },
-  {
     id: 'test-1',
     name: 'Wild Monarch Butterfly',
     categoryLabel: '✅ Valid Live Capture (Wild Insect)',
     expectedResult: 'live_wildlife',
     description: 'A genuine wildlife photo of a Monarch butterfly on a wildflower. Should award full EcoPoints and Pokédex card!',
-    imageUrl: 'https://share.google/jWBrDEwtDB0oPbowr',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/330px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg',
     simulatedHabitat: 'Grassland'
   },
   {
@@ -637,7 +608,7 @@ export const TEST_LAB_SAMPLES: TestLabSample[] = [
     categoryLabel: '✅ Valid Live Capture (Wild Mammal)',
     expectedResult: 'live_wildlife',
     description: 'A wild red fox captured roaming through woodland trees. Should award uncommon badge and 50 EcoPoints.',
-    imageUrl: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg/330px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg',
     simulatedHabitat: 'Forest'
   },
   {
@@ -646,7 +617,7 @@ export const TEST_LAB_SAMPLES: TestLabSample[] = [
     categoryLabel: '⚠️ Zoo / Aquarium Enclosure (Educational Mode)',
     expectedResult: 'zoo_educational',
     description: 'A captive Giant Panda inside a zoo enclosure with manmade structures. Should trigger Educational Mode (no competitive EcoPoints, but full Pokédex learning!).',
-    imageUrl: 'https://images.unsplash.com/photo-1564349683136-77e08dba1ef9?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Grosser_Panda.JPG/330px-Grosser_Panda.JPG',
     simulatedHabitat: 'Urban'
   },
   {
@@ -655,7 +626,7 @@ export const TEST_LAB_SAMPLES: TestLabSample[] = [
     categoryLabel: '🚫 Fake / AI / Screenshot Reject',
     expectedResult: 'fake_rejected',
     description: 'A synthetic 3D dragon / digital graphic screenshot. Should be instantly rejected by AI Fake Detection to keep leaderboards fair!',
-    imageUrl: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/St_Catherine%2C_St_George_and_the_Dragon_%28M%C3%A4staren_fr%C3%A5n_Kappenberg%29_-_Nationalmuseum_-_18337_%28brightened%29%2C_draken.png/330px-St_Catherine%2C_St_George_and_the_Dragon_%28M%C3%A4staren_fr%C3%A5n_Kappenberg%29_-_Nationalmuseum_-_18337_%28brightened%29%2C_draken.png',
     simulatedHabitat: 'Urban'
   },
   {
@@ -664,7 +635,7 @@ export const TEST_LAB_SAMPLES: TestLabSample[] = [
     categoryLabel: '🐠 Aquarium Pet Capture (Betta Fish)',
     expectedResult: 'live_wildlife',
     description: 'A striking blue halfmoon tail Betta fish in an aquarium. AI scans and identifies the exact Betta fish species!',
-    imageUrl: 'https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Male_Halfmoon_Betta.jpg/320px-Male_Halfmoon_Betta.jpg',
     simulatedHabitat: 'Wetland'
   }
 ];

@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { useAniDex } from '../context/AniDexContext';
 import { SpeciesInfo, SpeciesCategory, RarityTier } from '../types/anidex';
 import { soundEffects } from '../utils/soundEffects';
-import { getCategoryFallbackImage, getVerifiedSpeciesImage } from '../utils/imageUtils';
 import { 
   BookOpen, 
   Search, 
@@ -211,16 +210,15 @@ export const CollectionPokedexView: React.FC = () => {
                 </div>
 
                 {/* Card Image / Silhouette */}
-                <div className="relative aspect-square rounded-2xl overflow-hidden bg-black/60 border-2 border-white/10 mb-4 flex items-center justify-center group">
+                <div className="relative aspect-square rounded-2xl overflow-hidden bg-black/60 border-2 border-white/10 mb-4 flex items-center justify-center">
                   {isUnlocked ? (
                     <>
                       <img
-                        src={getVerifiedSpeciesImage(sp)}
+                        src={sp.defaultImageUrl}
                         alt={sp.commonName}
-                        referrerPolicy="no-referrer"
                         className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                         onError={(e) => {
-                          (e.target as HTMLImageElement).src = getCategoryFallbackImage(sp.category);
+                          (e.target as HTMLImageElement).src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/US_199_Redwood_Highway.jpg/330px-US_199_Redwood_Highway.jpg';
                         }}
                       />
                       {/* Audio Button */}
@@ -236,29 +234,14 @@ export const CollectionPokedexView: React.FC = () => {
                       </button>
                     </>
                   ) : (
-                    <div className="relative w-full h-full overflow-hidden bg-slate-950 flex items-center justify-center">
-                      {/* Animal Silhouette Image */}
-                      <img
-                        src={getVerifiedSpeciesImage(sp)}
-                        alt="Locked Silhouette"
-                        referrerPolicy="no-referrer"
-                        className="w-full h-full object-cover filter brightness-0 contrast-200 opacity-60 group-hover:opacity-85 transition-all duration-500 select-none pointer-events-none"
-                        onError={(e) => {
-                          (e.target as HTMLImageElement).src = getCategoryFallbackImage(sp.category);
-                        }}
-                      />
-                      {/* Dark overlay & badge */}
-                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent flex flex-col items-center justify-end p-3 text-center space-y-1">
-                        <div className="bg-slate-900/90 p-2 rounded-full border border-slate-700/80 shadow-lg">
-                          <Lock className="w-4 h-4 text-amber-400 animate-pulse" />
-                        </div>
-                        <span className="text-[10px] font-extrabold text-slate-300 uppercase tracking-widest">
-                          Locked Silhouette
-                        </span>
-                        <span className="text-[10px] text-emerald-400 font-bold bg-emerald-950/90 px-2 py-0.5 rounded-md border border-emerald-800/80">
-                          Search in {sp.habitat}
-                        </span>
-                      </div>
+                    <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center space-y-2 bg-slate-950/80">
+                      <Lock className="w-10 h-10 text-slate-600 animate-pulse" />
+                      <span className="text-xs font-black text-slate-500 uppercase tracking-widest">
+                        Locked Silhouette
+                      </span>
+                      <span className="text-[11px] text-emerald-400/80 bg-emerald-950/80 px-2.5 py-1 rounded-lg border border-emerald-800/80 font-medium">
+                        Search in {sp.habitat}
+                      </span>
                     </div>
                   )}
                 </div>

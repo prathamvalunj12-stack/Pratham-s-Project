@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { useAniDex } from '../context/AniDexContext';
-import { getCategoryFallbackImage, getVerifiedSpeciesImage } from '../utils/imageUtils';
 import { TreeCertificate } from '../types/anidex';
 import { 
   ShieldCheck, 
@@ -181,15 +180,7 @@ export const ParentDashboardView: React.FC = () => {
             {pendingVerification.map(obs => (
               <div key={obs.id} className="bg-slate-800 p-4 rounded-2xl border border-slate-700 flex items-center justify-between gap-4">
                 <div className="flex items-center gap-3 min-w-0">
-                  <img 
-                    src={getVerifiedSpeciesImage(obs)} 
-                    alt={obs.commonName} 
-                    referrerPolicy="no-referrer"
-                    className="w-14 h-14 rounded-xl object-cover border border-white/10 flex-shrink-0" 
-                    onError={(e) => {
-                      (e.target as HTMLImageElement).src = getCategoryFallbackImage(obs.category);
-                    }}
-                  />
+                  <img src={obs.imageUrl} alt={obs.commonName} className="w-14 h-14 rounded-xl object-cover border border-white/10 flex-shrink-0" />
                   <div className="min-w-0 space-y-1">
                     <h4 className="font-extrabold text-sm text-white truncate">{obs.commonName}</h4>
                     <p className="text-[11px] text-slate-400 truncate">{obs.location.placeName} ({obs.location.habitat})</p>

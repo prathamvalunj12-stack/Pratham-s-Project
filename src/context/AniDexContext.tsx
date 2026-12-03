@@ -90,7 +90,7 @@ const INITIAL_OBSERVATIONS: Observation[] = [
     category: 'Insect',
     rarity: 'Rare',
     iucnStatus: 'Endangered',
-    imageUrl: 'https://share.google/jWBrDEwtDB0oPbowr',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg/330px-Monarch_Butterfly_Danaus_plexippus_Male_2664px.jpg',
     timestamp: new Date(Date.now() - 86400000 * 2).toISOString(),
     location: {
       lat: 37.3688,
@@ -120,7 +120,7 @@ const INITIAL_OBSERVATIONS: Observation[] = [
     category: 'Mammal',
     rarity: 'Uncommon',
     iucnStatus: 'Least Concern',
-    imageUrl: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg/330px-Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%28cropped%29.jpg',
     timestamp: new Date(Date.now() - 86400000 * 5).toISOString(),
     location: {
       lat: 37.3861,
@@ -150,7 +150,7 @@ const INITIAL_OBSERVATIONS: Observation[] = [
     category: 'Bird',
     rarity: 'Common',
     iucnStatus: 'Least Concern',
-    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Blue_jay_in_PP_%28cropped%29.jpg/800px-Blue_jay_in_PP_%28cropped%29.jpg',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Blue_jay_in_PP_%2830960%29.jpg/330px-Blue_jay_in_PP_%2830960%29.jpg',
     timestamp: new Date(Date.now() - 86400000 * 1).toISOString(),
     location: {
       lat: 37.3750,
@@ -180,7 +180,7 @@ const INITIAL_OBSERVATIONS: Observation[] = [
     category: 'Bird',
     rarity: 'Common',
     iucnStatus: 'Least Concern',
-    imageUrl: 'https://images.unsplash.com/photo-1536514072410-5019a3c69182?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Pavo_cristatus_dhanmondi.jpg/330px-Pavo_cristatus_dhanmondi.jpg',
     timestamp: new Date(Date.now() - 3600000 * 5).toISOString(),
     location: {
       lat: 37.3690,
@@ -210,7 +210,7 @@ const INITIAL_OBSERVATIONS: Observation[] = [
     category: 'Mammal',
     rarity: 'Legendary',
     iucnStatus: 'Endangered',
-    imageUrl: 'https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tiger_in_Ranthambhore.jpg/330px-Tiger_in_Ranthambhore.jpg',
     timestamp: new Date(Date.now() - 3600000 * 12).toISOString(),
     location: {
       lat: 37.3820,
